@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.item-card {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 15px auto;
+  max-width: 700px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.item-card h3 {
+  color: #2c3e50;
+}
+
+button {
+  background-color: #3498db;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
